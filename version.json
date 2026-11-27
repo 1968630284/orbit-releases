@@ -1,0 +1,8 @@
+{
+    "versionName":  "2.1.1",
+    "versionCode":  4,
+    "apkUrl":  "https://github.com/1968630284/orbit-releases/releases/download/v2.1.1/orbit-v2.1.1-arm64.apk",
+    "sha256":  "d813a0f50ca05a139996f81a742e4a272668576f7000b77909a0ab5009aa1061",
+    "publishedAt":  "2026-11-27 19:58",
+    "changelog":  "1. 修复外观切换半黑半白与延迟，升级零延迟瞬切及状态栏反色\n2. 消除顶栏与首张卡片之间多余空白\n3. 重塑三环独立微胶囊与低负载圆弧，修正主机 0 核显示"
+}
