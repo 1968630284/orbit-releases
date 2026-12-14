@@ -1,8 +1,8 @@
 {
-    "versionName":  "3.1.0",
-    "versionCode":  9,
-    "apkUrl":  "https://github.com/1968630284/orbit-releases/releases/download/v3.1.0/orbit-v3.1.0-arm64.apk",
-    "sha256":  "c0b34974387aed76b6a72c74be1b0198fbc4f5f1021b11ff6bc7fae5fa0eb5b2",
-    "publishedAt":  "2026-12-14 15:52",
-    "changelog":  "1. 真·高透 GPU 实时折射液态玻璃底栏：接入 Impeller GLSL 光学折射着色器，底层文字曲线清澈透出，边缘与水滴滑块实时曲面弯曲折射与微放大\n2. 顶栏滚动联动渐显 + 全站换用 iOS 原生下拉刷新菊花，彻底消除安卓原生加载条与圆盘\n3. 大数字升级为物理滚轮跳动（CPU、内存、磁盘、实时网速、流量总额）\n4. 新增再点当前底栏图标平滑回顶与首页卡片轻点直达历史曲线\n5. 重塑流量配额弹窗与登录页为 3.0 钛金属极简风，全站视觉彻底统一"
+    "versionName":  "4.0.0",
+    "versionCode":  10,
+    "apkUrl":  "https://github.com/1968630284/orbit-releases/releases/download/v4.0.0/orbit-v4.0.0-arm64.apk",
+    "sha256":  "e2ff2d698bcaad50c9b522433284a22b1897cdcc4f7fbafbbd61acfefc49747b",
+    "publishedAt":  "2026-12-14 16:12",
+    "changelog":  "1. 全面接入 GitHub 满血开源液态玻璃引擎 liquid_glass_renderer（启用 Flutter GPU + Impeller）：支持 Apple 连续曲率超椭圆、3D 物理斜切折射、光学色散与按压/拖动 Loupe 纯水晶放大镜水滴\n2. 彻底取消突兀的全宽传统顶栏，重塑为上下同源的「顶部对称悬浮液态玻璃岛」（左节点状态岛 + 右同步/设置融合岛，与底栏共享 BackdropGroup 单次 GPU 捕获）\n3. 根治历史页「网络速率」卡片拖动时上下左右挤压抖动（固定单行时间抬头 + 严格等宽双列速率区），移除首页大卡片滑屏误触缩放并锚定数字滚轮单位\n4. 新增顶屏「静音呼吸氛围光」（余光感知正常/高负载/断连）、Apple 分级精密触觉语法与长按主机信息卡一键复制状态摘要菜单"
 }
