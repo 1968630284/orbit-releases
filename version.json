@@ -1,8 +1,8 @@
 {
-    "versionName":  "4.0.0",
-    "versionCode":  10,
-    "apkUrl":  "https://github.com/1968630284/orbit-releases/releases/download/v4.0.0/orbit-v4.0.0-arm64.apk",
-    "sha256":  "e2ff2d698bcaad50c9b522433284a22b1897cdcc4f7fbafbbd61acfefc49747b",
-    "publishedAt":  "2026-12-14 16:12",
-    "changelog":  "1. 全面接入 GitHub 满血开源液态玻璃引擎 liquid_glass_renderer（启用 Flutter GPU + Impeller）：支持 Apple 连续曲率超椭圆、3D 物理斜切折射、光学色散与按压/拖动 Loupe 纯水晶放大镜水滴\n2. 彻底取消突兀的全宽传统顶栏，重塑为上下同源的「顶部对称悬浮液态玻璃岛」（左节点状态岛 + 右同步/设置融合岛，与底栏共享 BackdropGroup 单次 GPU 捕获）\n3. 根治历史页「网络速率」卡片拖动时上下左右挤压抖动（固定单行时间抬头 + 严格等宽双列速率区），移除首页大卡片滑屏误触缩放并锚定数字滚轮单位\n4. 新增顶屏「静音呼吸氛围光」（余光感知正常/高负载/断连）、Apple 分级精密触觉语法与长按主机信息卡一键复制状态摘要菜单"
+    "versionName":  "4.1.0",
+    "versionCode":  11,
+    "apkUrl":  "https://github.com/1968630284/orbit-releases/releases/download/v4.1.0/orbit-v4.1.0-arm64.apk",
+    "sha256":  "f4288c01edf5346afdd0dbabb1231510788672975fa5887b3322ad32eb6ab16f",
+    "publishedAt":  "2026-12-14 16:38",
+    "changelog":  "1. 顶部极简化方案 3 + 真实物理光学映射：彻底取消多余时间与右上角按钮，仅留左上角单颗满血液态玻璃胶囊，绿色呼吸灯实时将翡翠微光映射进玻璃体色与左侧腔体内散射光晕（高负载切琥珀、断连原地弹簧展开珊瑚红重试，轻点即原地刷新或切主机）\n2. 底部升级 iOS 26 原生「3+1 满血液态融合双岛」：左侧 3 Tab 主胶囊 + 右侧独立圆形设置玻璃球，单手大拇指直达设置，拉拽靠近时边缘真实液态粘连融合\n3. 全站彻底消除发方感：统一 Apple 原生连续曲率超椭圆（RoundedSuperellipseBorder）与全胶囊几何规范，重塑所有主卡片、分段切换条、主操作按钮及设置/更新/配额三大底部弹窗\n4. 历史页升级 Apple 原生果味柔和曲线：丝绸平滑度 0.46 + 温润 Apple 系统柔和色阶 + 三段丝绒渐隐光幕与柔和末端光晕锚点"
 }
