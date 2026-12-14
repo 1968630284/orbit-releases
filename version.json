@@ -1,8 +1,8 @@
 {
-    "versionName":  "2.2.0",
-    "versionCode":  7,
-    "apkUrl":  "https://github.com/1968630284/orbit-releases/releases/download/v2.2.0/orbit-v2.2.0-arm64.apk",
-    "sha256":  "c74cf2e13aecf9fcb46d03cb1b269b7f8c9fddde5501119ffeaf47243e414abb",
-    "publishedAt":  "2026-11-27 21:38",
-    "changelog":  "1. 升级酷安同款真·液态玻璃底栏：高透轻磨砂底框 + 悬浮凸起彩虹棱镜水滴透镜\n2. 新增方向性滑移景深切页动效与弹性图标反馈\n3. 重塑 CPU/内存/磁盘为 270° 精密微刻度流光仪表盘\n4. 深度加固连接稳定性：切前台清理僵死连接池、12秒超时、TLS抖动重连、后台防抖与回前台自动恢复"
+    "versionName":  "3.0.0",
+    "versionCode":  8,
+    "apkUrl":  "https://github.com/1968630284/orbit-releases/releases/download/v3.0.0/orbit-v3.0.0-arm64.apk",
+    "sha256":  "6d48e80289f7ce1b88413d7e67219c9399f179f5f4612555994ec5021a6f43a2",
+    "publishedAt":  "2026-12-14 15:29",
+    "changelog":  "1. 全新 Orbit 3.0 Apple 钛金属极简重构：92% 单色中性灰阶、零卡片套娃、零装饰小图标\n2. 顶栏 ORACLE Logo 精缩至 11.5dp 并移除多余状态胶囊，画面更克制纯净\n3. 光学级纯净无色液态玻璃悬浮底栏：纤薄收窄比例 + CNC 双层对角镜面边 + 动态流光水滴凸镜滑块\n4. 首页重塑为超大 CPU 主数字与 25 格精密微刻度条，历史页升级为 Apple Stocks 锐利单色曲线"
 }
