@@ -1,8 +1,8 @@
 {
-    "versionName":  "4.3.1",
-    "versionCode":  15,
-    "apkUrl":  "https://github.com/1968630284/orbit-releases/releases/download/v4.3.1/orbit-v4.3.1-arm64.apk",
-    "sha256":  "7ee10fe118ad332edcff10d9d30c640af4fd4506b1ed8e6e8c908a734c890311",
-    "publishedAt":  "2026-12-21 17:46",
-    "changelog":  "1. 120Hz 满帧专项性能手术：顶底液态玻璃切换为 frost=0 纯清零模糊物理折射（直接跳过重型全分辨率高斯模糊 Pass，既更通透晶莹又大幅降低 GPU 负载）\n2. 彻底静态化液态玻璃 GPU 几何缓存：移除底栏导致每帧全组重算 3D 几何的 BlendGroup，左上角玻璃本体与阴影完全静态化，并将 C 形焦散光弧拆入独立 RepaintBoundary 纯硬件绘制（消除全部离屏 MaskFilter.blur）\n3. 停掉首页两条火花线 120Hz 永动呼吸（终结触发液态玻璃每秒全屏回读的空转根源），合并顶栏重复呼吸动画\n4. 为 3 个 Tab 增加 RepaintBoundary 光栅隔离与切换结束后自动 Offstage 休眠，滑动与切页彻底告别掉帧"
+    "versionName":  "5.0.0",
+    "versionCode":  16,
+    "apkUrl":  "https://github.com/1968630284/orbit-releases/releases/download/v5.0.0/orbit-v5.0.0-arm64.apk",
+    "sha256":  "eb46e78aa766bf73693bc022fbff3cbab7d890501920d223cf9a4e4d193a87b2",
+    "publishedAt":  "2026-12-27 13:00",
+    "changelog":  "Orbit v5.0.0 全方位旗舰观感与物理触感大升级（基于 5 个开源视觉与物理引擎，稳锁 120Hz 满帧）：\n1. 真物理跟手弹窗（smooth_sheets）：设置 / 软件更新 / 流量配额全面升级为 iOS 原生橡胶阻尼下拉，手拖时背景页面实时按进度跟手缩放与恢复圆角，支持「设置 → 软件更新」双层卡片堆叠景深推远。\n2. 全站物理弹簧引擎（motor）：切页、卡片交错入场、进度条与提示动画全面换装 CupertinoMotion 物理弹簧，打断操作无缝继承瞬时速度。\n3. 流体网格极光顶幕（mesh）与 CNC 钛金属质感：顶屏状态氛围光与登录页升级多色温流体网格微光幕（主页状态切换缓变、日常滑屏 0 重绘）；暗夜卡片新增顶部受光冷银高光脊线，浅色叠加双层自然影；顶底新增零模糊滚动边缘羽化幕。\n4. 全站 iOS 原生控件与 Lucide 图标系统：统一换装高定几何 Lucide 图标与 12% 柔彩微透设置徽章；退出登录与 HTTP 提醒升级为 CupertinoAlertDialog；重置日升级为带刻度震动的 iOS 滚轮选择器；复制提示升级为顶屏灵动岛悬浮胶囊，不再遮挡底栏液态玻璃。\n5. 1:1 真实骨骼屏（skeletonizer）与图表统一精修：首页/历史/流量加载态按真实卡片排版骨骼化；全站进度条统一为流光 TitaniumProgressBar；首页 CPU 新增负载状态微胶囊、主机信息新增快捷操作入口；历史曲线升级实线光柱准星，流量柱体新增垂直柔光质感。"
 }
